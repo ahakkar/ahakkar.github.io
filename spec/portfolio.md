@@ -57,7 +57,7 @@ The key words "must", "should" and "may" are used in their usual requirement sen
 
 One `<section class="summary-box">` at the top of `<main>`, before the projects. It holds:
 
-- A short label as its heading ("Currently").
+- A short label as its heading ("Current focus").
 - **Focus areas:** at most three, each a bold name followed by a few keywords. They should be
   backed by the projects on the page.
 - **Open to:** one line on the kind of work the author is open to, where, and from when
@@ -70,7 +70,7 @@ It is the author's own wording; agents may draft it, but `ahakkar` approves it.
 ### 3.2 Project fields
 
 Each project is one `<section class="project-item">` inside `<main>`, after the author summary
-and the section label ("Multiple highlight projects beginning from 2022"), with these fields:
+and the section label ("Selected projects"), with these fields:
 
 | Field | Required | Notes |
 |---|---|---|
