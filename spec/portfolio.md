@@ -57,7 +57,7 @@ The key words "must", "should" and "may" are used in their usual requirement sen
 
 One `<section class="summary-box">` at the top of `<main>`, before the projects. It holds:
 
-- A short label as its heading ("Currently").
+- A short label as its heading ("Current focus").
 - **Focus areas:** at most three, each a bold name followed by a few keywords. They should be
   backed by the projects on the page.
 - **Open to:** one line on the kind of work the author is open to, where, and from when
@@ -70,7 +70,7 @@ It is the author's own wording; agents may draft it, but `ahakkar` approves it.
 ### 3.2 Project fields
 
 Each project is one `<section class="project-item">` inside `<main>`, after the author summary
-and the section label ("Multiple highlight projects beginning from 2022"), with these fields:
+and the section label ("Selected projects"), with these fields:
 
 | Field | Required | Notes |
 |---|---|---|
@@ -86,8 +86,8 @@ and the section label ("Multiple highlight projects beginning from 2022"), with 
 ### 3.3 Ordering
 
 1. **Pinned projects** come first, in the order the author chooses. The author pins strong
-   highlights so they aren't buried under newer but weaker work (currently Workbot, OC2000
-   and Advent of Code).
+   highlights so they aren't buried under newer but weaker work (currently unclump, Workbot,
+   OC2000 and Advent of Code).
 2. The rest follow **newest first** by the most recent year of activity; ongoing projects
    count as the current year. Within the same year the author decides the order.
 3. Non-software projects (e.g. home infrastructure) come last.
@@ -138,7 +138,7 @@ the mockup disagree, this section wins. Design changes must still meet sections 
 - A near-black base with a **violet → pink → orange gradient used sparingly**: the name,
   project titles, tag borders, link buttons and small accents. Never on body text.
 - Soft shadows, very rounded corners, a frosted-glass top bar, a dark photo hero.
-- No web fonts and no monospace text.
+- No web fonts and no monospace text in the HTML. Images may show code in a monospace font.
 - Restrained motion (section 6.8). No scroll-driven animations and no parallax.
 
 ### 6.2 Themes
