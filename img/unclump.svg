@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 490" width="860" height="490" role="img" aria-labelledby="t d">
+  <title id="t">unclump before and after</title>
+  <desc id="d">A Rust function before and after unclump --fix, side by side. The fixed version has three blank lines inserted, marked in pink: before the for loop, between the loop and the section comment, and after the if block.</desc>
+  <defs>
+    <linearGradient id="grad-v" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a5cff"/>
+      <stop offset="0.55" stop-color="#ff2e7e"/>
+      <stop offset="1" stop-color="#ff8a3d"/>
+    </linearGradient>
+    <radialGradient id="glow-violet" cx="0" cy="0" r="1">
+      <stop offset="0" stop-color="#7a5cff" stop-opacity="0.3"/>
+      <stop offset="1" stop-color="#7a5cff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-orange" cx="1" cy="1" r="1">
+      <stop offset="0" stop-color="#ff8a3d" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#ff8a3d" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <!-- Background: the page background colour with its sunset glows -->
+  <rect width="860" height="490" fill="#0b0c12"/>
+  <rect width="860" height="490" fill="url(#glow-violet)"/>
+  <rect width="860" height="490" fill="url(#glow-orange)"/>
+
+  <!-- Divider between the two sides -->
+  <rect x="429" y="32" width="2" height="426" rx="1" fill="url(#grad-v)"/>
+
+  <!-- Labels -->
+  <g font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#eceef3">
+    <text x="40" y="62">Before</text>
+    <text x="470" y="62">After <tspan font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="18" fill="#ff7aa8">unclump --fix</tspan></text>
+  </g>
+  <g stroke="#262838" stroke-width="1">
+    <line x1="40" y1="78" x2="400" y2="78"/>
+    <line x1="470" y1="78" x2="830" y2="78"/>
+  </g>
+
+  <!-- Inserted blank lines -->
+  <g fill="#ff2e7e" fill-opacity="0.2">
+    <rect x="446" y="144" width="390" height="26" rx="4"/>
+    <rect x="446" y="248" width="390" height="26" rx="4"/>
+    <rect x="446" y="378" width="390" height="26" rx="4"/>
+  </g>
+  <g fill="#ff7aa8">
+    <rect x="446" y="144" width="3" height="26"/>
+    <rect x="446" y="248" width="3" height="26"/>
+    <rect x="446" y="378" width="3" height="26"/>
+  </g>
+
+  <g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace" font-size="16" fill="#eceef3" xml:space="preserve" style="white-space: pre">
+    <!-- Before -->
+    <text x="40" y="110"><tspan fill="#9d87ff">fn</tspan> total(items: &amp;[i32]) -&gt; i32 {</text>
+    <text x="40" y="136">    <tspan fill="#9d87ff">let mut</tspan> sum = 0;</text>
+    <text x="40" y="162">    <tspan fill="#9d87ff">for</tspan> item <tspan fill="#9d87ff">in</tspan> items {</text>
+    <text x="40" y="188">        sum += item;</text>
+    <text x="40" y="214">    }</text>
+    <text x="40" y="240" fill="#9297a7">    // Negative totals count as zero.</text>
+    <text x="40" y="266">    <tspan fill="#9d87ff">if</tspan> sum &lt; 0 {</text>
+    <text x="40" y="292">        sum = 0;</text>
+    <text x="40" y="318">    }</text>
+    <text x="40" y="344">    sum</text>
+    <text x="40" y="370">}</text>
+
+    <!-- After -->
+    <text x="470" y="110"><tspan fill="#9d87ff">fn</tspan> total(items: &amp;[i32]) -&gt; i32 {</text>
+    <text x="470" y="136">    <tspan fill="#9d87ff">let mut</tspan> sum = 0;</text>
+    <text x="470" y="188">    <tspan fill="#9d87ff">for</tspan> item <tspan fill="#9d87ff">in</tspan> items {</text>
+    <text x="470" y="214">        sum += item;</text>
+    <text x="470" y="240">    }</text>
+    <text x="470" y="292" fill="#9297a7">    // Negative totals count as zero.</text>
+    <text x="470" y="318">    <tspan fill="#9d87ff">if</tspan> sum &lt; 0 {</text>
+    <text x="470" y="344">        sum = 0;</text>
+    <text x="470" y="370">    }</text>
+    <text x="470" y="422">    sum</text>
+    <text x="470" y="448">}</text>
+  </g>
+
+  <!-- Legend -->
+  <rect x="40" y="430" width="26" height="22" rx="4" fill="#ff2e7e" fill-opacity="0.2"/>
+  <rect x="40" y="430" width="3" height="22" fill="#ff7aa8"/>
+  <text x="78" y="447" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" fill="#c9ccd6">inserted blank line</text>
+</svg>
