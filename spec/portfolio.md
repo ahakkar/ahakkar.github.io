@@ -86,8 +86,8 @@ and the section label ("Multiple highlight projects beginning from 2022"), with 
 ### 3.3 Ordering
 
 1. **Pinned projects** come first, in the order the author chooses. The author pins strong
-   highlights so they aren't buried under newer but weaker work (currently Workbot, OC2000
-   and Advent of Code).
+   highlights so they aren't buried under newer but weaker work (currently unclump, Workbot,
+   OC2000 and Advent of Code).
 2. The rest follow **newest first** by the most recent year of activity; ongoing projects
    count as the current year. Within the same year the author decides the order.
 3. Non-software projects (e.g. home infrastructure) come last.
@@ -138,7 +138,7 @@ the mockup disagree, this section wins. Design changes must still meet sections 
 - A near-black base with a **violet → pink → orange gradient used sparingly**: the name,
   project titles, tag borders, link buttons and small accents. Never on body text.
 - Soft shadows, very rounded corners, a frosted-glass top bar, a dark photo hero.
-- No web fonts and no monospace text.
+- No web fonts and no monospace text in the HTML. Images may show code in a monospace font.
 - Restrained motion (section 6.8). No scroll-driven animations and no parallax.
 
 ### 6.2 Themes
