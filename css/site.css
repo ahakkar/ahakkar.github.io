@@ -404,6 +404,7 @@ a:focus-visible, button:focus-visible {
 /* Images float right and the text flows underneath them once they end. */
 .project-item {
     display: flow-root;
+    scroll-margin-top: 5rem;    /* keeps a linked card clear of the sticky top bar */
     padding: 2.25rem;
     background: var(--surface);
     border: 1px solid var(--card-line);
